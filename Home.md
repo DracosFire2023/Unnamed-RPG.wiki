@@ -11,7 +11,7 @@ The reason we only have a forest fight stage is because enterWorld() is a forest
 Future plans include:
 
 - magic
-- different attacks for magic and melee
+- multiple attacks for magic and melee
 - level ups for attacks, health and magic
 - sound
 - better graphics
