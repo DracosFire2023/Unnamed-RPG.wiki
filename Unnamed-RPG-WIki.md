@@ -6,7 +6,7 @@ enterWorld() allows the player to navigate using A,W,S,D until they are attacked
 
 At this point movement is disabled and the player must click on the enemy to launch an attack before being attacked.
 
-As of now, the only fight stage is a forest because enterWorld() is a forest level. The next level will be a desert where enterDesert() fight stage will be used.
+The reason we only have a forest fight stage is because enterWorld() is a forest level. The next level will be a desert where enterDesert() fight stage will be used. Probably will rename enterWorld() to forestWorld() .
 
 Future plans include:
 - magic
